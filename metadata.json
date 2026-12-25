@@ -1,0 +1,6 @@
+{
+  "name": "Vibra Code",
+  "description": "Open-source AI mobile app builder studio. Describe what you want in plain English, iterate with live chat, inspect Expo React Native code, and test interactively inside a live device preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
